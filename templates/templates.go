@@ -14,11 +14,13 @@ func createFolders(paths []string) {
 	}
 }
 
-func CreateGoProject(name string) {
+func CreateShotProject(path string, name string) {
 	paths := []string{
-		name + "/cmd",
-		name + "/pkg",
-		name + "/internal",
+		path + "/" + name + "/C4D",
+		path + "/" + name + "/Comp/Footage",
+		path + "/" + name + "/PreRenders",
+		path + "/" + name + "/Render",
+		path + "/" + name + "/Source",
 	}
 
 	createFolders(paths)
@@ -26,16 +28,16 @@ func CreateGoProject(name string) {
 	fmt.Printf("Проект %+v создан", name)
 }
 
-func CreateMotionProject(name string) {
+func CreateMainProject(path string, name string) {
 
 	paths := []string{
-		name + "/01_Source/Fonts",
-		name + "/01_Source/Assets",
-		name + "/01_Source/Setups",
-		name + "/01_Source/Textures",
-		name + "/02_PreProduction",
-		name + "/03_Production",
-		name + "/04_OUT/to_client",
+		path + "/" + name + "/01_Source/Fonts",
+		path + "/" + name + "/01_Source/Assets",
+		path + "/" + name + "/01_Source/Setups",
+		path + "/" + name + "/01_Source/Textures",
+		path + "/" + name + "/02_PreProduction",
+		path + "/" + name + "/03_Production",
+		path + "/" + name + "/04_OUT/to_client",
 	}
 
 	createFolders(paths)
